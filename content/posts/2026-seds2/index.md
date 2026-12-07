@@ -12,7 +12,7 @@ With only seven of the region's clubs entering this round, the standard was high
 with teams boosted by guest players from absent clubs.
 
 Invicta started the day with a disjointed performance against the home club, Horsham Tigers, in
-which the team didn't give the best account of themselves, ultimately losing 8-2. The second match,
+which we didn't give the best account of ourselves, ultimately losing 8-2. The second match,
 against an impressive and youthful Wolves side, finished with a similar scoreline but the
 performance was much improved.
 
