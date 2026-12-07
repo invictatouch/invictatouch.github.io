@@ -4,9 +4,9 @@ slug: 'asia-pacific-seniors'
 date: 2026-10-12T10:00:00
 image: adriandanmartineddie.jpg
 summary:
-  Dan Dyer won bronze by a single try with the England men's 45s in the Asia Pacific Seniors Touch
-  Cup on Saturday but three other Invicta representatives were on the wrong side of similarly
-  close scorelines in their third-place deciders.
+  One Invicta representative won bronze by a single try in the Asia Pacific Seniors Touch Cup on
+  Saturday but three others were on the wrong side of similarly close scorelines in their
+  third-place deciders.
 ---
 Nine of the ten finals in Utsunomiya were contested by the traditional international touch powers
 Australia and New Zealand, with the exception being the one division in which New Zealand did not
