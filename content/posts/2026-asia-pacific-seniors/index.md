@@ -14,15 +14,15 @@ for England the tournament represents an opportunity for its seniors and masters
 themselves against higher-level opposition as they build towards the 2028 World Cup in New Zealand.
 
 Fresh from [their triumph at the European Championships in France in
-July]({{<relref "/posts/2026-euros-results" >}}), Adrian Riggs and Martin Reynard have once again
-been selected in the England men's over-55s squad. They will take on Australia, New Zealand, and
-hosts Japan over the four days.
+July]({{<relref "/posts/2026-euros-results" >}}), **Adrian Riggs** and **Martin Reynard** have once
+again been selected in the England men's over-55s squad. They will take on Australia, New Zealand,
+and hosts Japan over the four days.
 
-In the men's 45s Dan Dyer retains his place in the England team that won Euros silver in the summer
-as they face world champions Australia, World Cup runners-up New Zealand, hosts Japan, and Chinese
-Taipei in their division.
+In the men's 45s **Dan Dyer** retains his place in the England team that won Euros silver in the
+summer as they face world champions Australia, World Cup runners-up New Zealand, hosts Japan, and
+Chinese Taipei in their division.
 
-Invicta's Eddie French will also be making the trip to Japan as assistant coach for the England
+Invicta's **Eddie French** will also be making the trip to Japan as assistant coach for the England
 men's 50s team.
 
 The Asia-Pacific Seniors Touch Cup begins on Wednesday 7th October at the Tochigi Sports Park in
