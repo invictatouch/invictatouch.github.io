@@ -1,0 +1,90 @@
+{{ define "head" }}
+  <script src="https://kit.fontawesome.com/924a0097e6.js" crossorigin="anonymous"></script>
+{{ end }}
+{{ define "main" }}
+  <h1>Learn Touch</h1>
+  <div class="row gx-lg-3">
+    {{ range .Params.images }}
+    <div class="col-lg-4 mt-2 mb-3 position-relative">
+      <img src="{{ .file }}" class="img-fluid rounded"/>
+    </div>
+    {{ end }}
+  </div>
+  <ul class="nav nav-tabs mb-3">
+    {{ $currentPage := . }}
+    {{ range .Parent.Pages.ByWeight }}
+    <li class="nav-item">
+      <a class="nav-link {{ if eq . $currentPage }}active text-secondary{{ else }}text-primary{{ end }}" href="{{ .Permalink }}">{{ .Title }}</a>
+    </li>
+    {{ end }}
+  </ul>
+  {{ .Content }}
+
+  {{ with .Params.videos }}
+  <div class="row mt-4">
+    {{ range . }}
+    <div class="col-lg-4 col-md-6 mb-4">
+      {{ partial "videocard.html" . }}
+    </div>
+    {{ end }}
+  </div>
+  <div class="modal fade" id="video-modal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h4 class="modal-title">
+            <span id="video-title"></span>
+            <small id="video-subtitle" class="text-muted"></small>
+          </h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" />
+        </div>
+        <div class="modal-body ratio ratio-16x9">
+          <iframe id="video-iframe"
+                  frameborder="0"
+                  allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope"
+                  allowfullscreen></iframe>
+        </div>
+        <div class="modal-footer">
+          <button id="restart-button" class="btn btn-secondary me-auto">
+            <span class="bi-skip-start-circle"></span>
+            Restart
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    var tag = document.createElement('script');
+    tag.id = 'youtube-api';
+    tag.src = 'https://www.youtube.com/iframe_api';
+    var firstScriptTag = document.getElementsByTagName('script')[0];
+    firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
+
+    function onYouTubeIframeAPIReady() {
+      document.querySelector('#video-modal').addEventListener('show.bs.modal', function(event) {
+        document.querySelector('#video-iframe').setAttribute('src', event.relatedTarget.dataset.src);
+        document.querySelector('#video-title').textContent = event.relatedTarget.dataset.title;
+        document.querySelector('#video-subtitle').textContent = event.relatedTarget.dataset.subtitle;
+        start = event.relatedTarget.dataset.start
+        end = event.relatedTarget.dataset.end
+        var player = new YT.Player('video-iframe', {events: {'onStateChange': onPlayerStateChange}});
+        document.querySelector('#restart-button').addEventListener('click', function(event) {
+          player.seekTo(start);
+        });
+      });
+      document.querySelector('#video-modal').addEventListener('hidden.bs.modal', function() {
+        document.querySelector('#video-iframe').removeAttribute('src');
+      });
+    }
+    function onPlayerStateChange(event) {
+      if (event.data == YT.PlayerState.PLAYING) {
+        var currentTime = event.target.getCurrentTime();
+        if (currentTime < start || (end > 0 && currentTime >= end)) {
+          event.target.seekTo(start);
+        }
+      }
+    }
+  </script>
+  {{ end }}
+
+{{ end }}

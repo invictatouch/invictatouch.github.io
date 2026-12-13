@@ -1,0 +1,31 @@
+<div class="card h-100">
+  <a href="#" data-bs-toggle="modal"
+              data-bs-target="#video-modal"
+              data-title="{{ .title }}"
+              data-subtitle="{{ .subtitle }}"
+              data-src="https://www.youtube.com/embed/{{ .id }}?{{ if .start }}start={{ .start }}&amp;{{ end }}{{ if .end }}end={{ .end }}&amp;{{ end }}autoplay=1&amp;modestbranding=1&amp;enablejsapi=1&amp;iv_load_policy=3"
+              data-start="{{ with .start }}{{ . }}{{ else }}0{{ end }}"
+              data-end="{{ with .end }}{{ . }}{{ else }}0{{ end }}"
+              class="position-relative text-light">
+    <img src="https://img.youtube.com/vi/{{ .id }}/{{ with .thumbnail }}{{ . }}{{ else }}maxresdefault.jpg{{ end }}" class="card-img-top"/>
+    <div class="overlay">
+      <span class="bi-play-circle"></span>
+    </div>
+  </a>
+  <div class="card-body">
+    <h4 class="card-title text-primary">
+      {{ .title }}
+      {{ if .subtitle }}<small class="text-muted">{{ .subtitle }}</small>{{ end }}
+    </h4>
+    <div class="small text-muted">
+      {{ .description }}
+    </div>
+  </div>
+  <div class="card-footer">
+    <small class="text-muted">
+      Credit: <a href="{{ .credit_url }}">{{ .credit }}</a>
+      {{ if .credit_detail }}<br/> {{ .credit_detail }}{{ end }}
+    </small>
+  </div>
+</div>
+
