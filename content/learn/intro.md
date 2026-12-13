@@ -1,5 +1,5 @@
 ---
-title: 'Learn - Introduction'
+title: 'Learn Touch - Introduction'
 linkTitle: 'Introduction'
 slug: 'intro'
 weight: 1
