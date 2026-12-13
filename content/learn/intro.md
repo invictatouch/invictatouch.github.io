@@ -1,5 +1,6 @@
 ---
-title: 'Introduction'
+title: 'Learn - Introduction'
+linkTitle: 'Introduction'
 slug: 'intro'
 weight: 1
 menus:

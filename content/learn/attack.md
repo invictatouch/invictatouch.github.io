@@ -1,5 +1,6 @@
 ---
-title: 'Attack'
+title: 'Learn Touch - Attack'
+linkTitle: 'Attack'
 slug: 'attack'
 weight: 4
 

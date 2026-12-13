@@ -14,7 +14,7 @@
     {{ $currentPage := . }}
     {{ range .Parent.Pages.ByWeight }}
     <li class="nav-item">
-      <a class="nav-link {{ if eq . $currentPage }}active text-secondary{{ else }}text-primary{{ end }}" href="{{ .Permalink }}">{{ .Title }}</a>
+      <a class="nav-link {{ if eq . $currentPage }}active text-secondary{{ else }}text-primary{{ end }}" href="{{ .Permalink }}">{{ .LinkTitle }}</a>
     </li>
     {{ end }}
   </ul>

@@ -1,5 +1,6 @@
 ---
-title: 'Skills'
+title: 'Learn Touch - Skills'
+linkTitle: 'Skills'
 slug: 'skills'
 weight: 6
 

@@ -1,5 +1,6 @@
 ---
-title: 'Driving'
+title: 'Learn Touch - Driving'
+linkTitle: 'Driving'
 slug: 'driving'
 weight: 3
 
