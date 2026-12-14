@@ -12,6 +12,12 @@ videos:
      set-up play (33, 32, 21, etc.).
    credit: 7th Touch
    credit_url: https://7thtouch.com
+ - title: Late Switch
+   id: m_W0oghns-0
+   description: >
+     Simple attacking move (sometimes called a Cut).
+   credit: Touch Screen
+   credit_url: https://www.youtube.com/@touch.screen
  - title: 32-Peel
    subtitle: (32-Short/Rooster)
    id: SZE3_lS4dF8
