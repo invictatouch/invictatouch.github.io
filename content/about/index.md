@@ -8,6 +8,12 @@ menus:
     weight: 3
 
 committee:
+ - forename: Ellen
+   surname: Alexander
+   roles:
+    - Secretary
+    - Safeguarding
+   mugshot: ellen.jpg
  - forename: Mike
    surname: Bailey
    roles:
@@ -22,29 +28,28 @@ committee:
  - forename: Tom
    surname: Humphreys
    roles:
-    - Juniors &amp; Safeguarding
+    - Juniors
+    - Safeguarding Lead
+    - Coach
    mugshot: tom.jpg
- - forename: Ellen
-   surname: King
-   roles:
-    - Secretary
-   mugshot: ellen.jpg
- - forename: Gus
-   surname: Lister
-   roles:
-    - Equipment &amp; Merchandise
-   mugshot: gus.jpg
  - forename: Vaughn
    surname: Meredith
    roles:
     - Chair
-    - Adults &amp; Universities
+    - Lead Coach
    mugshot: vaughn.jpg
+ - forename: Devon
+   surname: Summerfield
+   roles:
+    - Socials
+    - Social Media
+   mugshot: devon.jpg
  - forename: Lydia
    surname: Ticehurst
    roles:
+    - Coach
     - Social Media
-   mugshot: lydia.jpg?2026
+   mugshot: lydia.jpg
  - forename: Suz
    surname: Wilson
    roles:
