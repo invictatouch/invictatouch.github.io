@@ -33,6 +33,12 @@ videos:
      32-short.
    credit: Touch Screen
    credit_url: https://www.youtube.com/@touch.screen
+ - title: The Quickie
+   id: gzhiLazON0M
+   description: >
+     Explanation of quickie plays.
+   credit: Touch Screen
+   credit_url: https://www.youtube.com/@touch.screen
  - title: Simple Sweeper Set-up
    id: fTBkBZPngv4
    description: >
